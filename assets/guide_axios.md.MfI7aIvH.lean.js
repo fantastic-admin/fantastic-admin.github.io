@@ -1,0 +1,1 @@
+import{it as e,n as t,rt as n,vt as r}from"./chunks/framework.B5qs1wpt.js";var i=JSON.parse(`{"title":"与服务端交互","description":"","frontmatter":{},"headers":[],"relativePath":"guide/axios.md","filePath":"guide/axios.md"}`),a={name:`guide/axios.md`};function o(t,i,a,o,s,c){return r(),n(`div`,null,[...i[0]||=[e("",56)]])}var s=t(a,[[`render`,o]]);export{i as __pageData,s as default};

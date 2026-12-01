@@ -1,0 +1,1 @@
+import{it as e,rt as t,vt as n}from"./chunks/framework.B5qs1wpt.js";var r=JSON.parse(`{"title":"技术支持","description":"","frontmatter":{},"headers":[],"relativePath":"support.md","filePath":"support.md"}`),i=Object.assign({name:`support.md`},{setup(r){return(r,i)=>(n(),t(`div`,null,[...i[0]||=[e("",19)]]))}});export{r as __pageData,i as default};

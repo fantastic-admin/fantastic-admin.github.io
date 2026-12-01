@@ -1,0 +1,1 @@
+import{it as e,n as t,rt as n,vt as r}from"./chunks/framework.B5qs1wpt.js";var i=JSON.parse(`{"title":"构建与预览","description":"","frontmatter":{},"headers":[],"relativePath":"guide/build.md","filePath":"guide/build.md"}`),a={name:`guide/build.md`};function o(t,i,a,o,s,c){return r(),n(`div`,null,[...i[0]||=[e("",7)]])}var s=t(a,[[`render`,o]]);export{i as __pageData,s as default};

@@ -1,0 +1,1 @@
+import{it as e,n as t,rt as n,vt as r}from"./chunks/framework.B5qs1wpt.js";var i=JSON.parse(`{"title":"JSX","description":"","frontmatter":{},"headers":[],"relativePath":"guide/jsx.md","filePath":"guide/jsx.md"}`),a={name:`guide/jsx.md`};function o(t,i,a,o,s,c){return r(),n(`div`,null,[...i[0]||=[e("",13)]])}var s=t(a,[[`render`,o]]);export{i as __pageData,s as default};
